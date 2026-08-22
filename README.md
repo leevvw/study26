@@ -562,4 +562,4 @@ pm2 restart lecture-api --update-env
 
 ## Architecture
 
-![서비스 아키텍처]({https://github.com/leevvw/study26/blob/main/architecture.png?raw=true})
+![서비스 아키텍처](https://github.com/leevvw/study26/blob/d1d994a3a13d0aa546796e27599284809dd8e127/architecture.png)
